@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.3](https://github.com/proconnect-gouv/release-action/compare/v1.3.2...v1.3.3) (2026-12-14)
+
+### Dépendances
+
+- ⬆️ Bump peter-evans/create-pull-request from v8.1.3 to v8.1.4 ([#31](https://github.com/proconnect-gouv/release-action/issues/31)) ([892af60](https://github.com/proconnect-gouv/release-action/commit/892af60304bc673a7cff5a9e650f397350904365))
+- ⬆️ Lock file maintenance ([#32](https://github.com/proconnect-gouv/release-action/issues/32)) ([a1a315d](https://github.com/proconnect-gouv/release-action/commit/a1a315db49379d5808b6cc0fa59e957de18491f1))
+- ⬆️ Bump prettier from 3.10.1 to 3.10.2 ([#28](https://github.com/proconnect-gouv/release-action/issues/28)) ([85a08e9](https://github.com/proconnect-gouv/release-action/commit/85a08e91ce5ef92ac74d74498a8c9e61fe56cf5f))
+- ⬆️ Bump release-it from 21.1.3 to 21.2.0 ([#29](https://github.com/proconnect-gouv/release-action/issues/29)) ([bcb7057](https://github.com/proconnect-gouv/release-action/commit/bcb7057cd4424979967dde047b0ce963bc93cb53))
+
 ## [1.3.2](https://github.com/proconnect-gouv/release-action/compare/v1.3.1...v1.3.2) (2026-11-23)
 
 ### Dépendances

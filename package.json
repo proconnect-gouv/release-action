@@ -1,6 +1,6 @@
 {
   "name": "@proconnect-gouv/release-action",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "private": true,
   "license": "MIT",
   "type": "module",
